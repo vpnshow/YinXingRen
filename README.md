@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂隐形人(YinXingRen)**
 >
-> [访问官网](https://eoht.net/serve/airport/yinxingren) · [查看套餐价格](#yinxingren-vpn-plans) · [查看测速参考](#yinxingren-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/yinxingren" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐价格](#yinxingren-vpn-plans) · [查看测速参考](#yinxingren-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：星耀风暴 ¥109/年、80GB/月，流量按月重置；短期使用可选白银纪元，¥24/月、144GB/月。
 > - **线路与场景**：服务介绍主打纯专线与 VLESS 协议，列有多地区节点及流媒体、AI 支持；可先月付核对常用节点与本地运营商表现。
