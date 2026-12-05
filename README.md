@@ -1,6 +1,6 @@
 <a id="yinxingren-vpn-review"></a>
 
-# 隐形人(YinXingRen)VPN官网注册地址｜专线测速｜价格与套餐详解
+# 隐形人机场（YinXingRen）VPN评测：官网入口、专线套餐与订阅方式
 
 ![隐形人(YinXingRen)](https://i.eoht.net/airport/yinxingren_logo.webp "隐形人(YinXingRen)")
 
@@ -34,7 +34,7 @@
 
 - **节点覆盖**：服务介绍列有香港、台湾、日本、新加坡、美国等 60+ 核心节点，方便按访问地区选择出口。
 - **流媒体与 AI**：支持 Netflix、Disney+、ChatGPT 等服务；套餐页还列有 Prime Video、BBC、Abema、TVer、GitHub Copilot 和 Hugging Face 等使用场景。
-- **通用订阅**：可用于 Clash、Shadowrocket 等兼容客户端，**订阅链接需要联系客服获取**，拿到链接后再按对应客户端教程导入。
+- **通用订阅**：可用于 Clash、Shadowrocket 等兼容客户端。**订阅链接需要联系客服获取**，拿到链接后可[按设备查看订阅导入教程](https://eoht.net/serve/antiwall/summary)。
 - **服务保障**：机场介绍列有 **24 小时在线客服、不满意退款及线路故障 1 小时内修复**的承诺；具体退款适用范围、申请方式和故障处理安排，请以当前服务条款与客服确认为准。
 
 <a id="yinxingren-vpn-plans"></a>
@@ -90,7 +90,7 @@
 
 ### 隐形人(YinXingRen)VPN通用订阅怎么获取？
 
-通用订阅需要联系客服获取，可同时说明自己使用的系统和客户端。拿到适配链接后，按 [Clash Verge Rev 教程](https://eoht.net/serve/antiwall/clash-verge-rev)或 [Shadowrocket 教程](https://eoht.net/serve/antiwall/shadowrocket)导入并更新节点；其他客户端可查看[科学上网客户端教程汇总](https://eoht.net/serve/antiwall/summary)。订阅链接包含账号访问权限，不要公开分享。
+通用订阅需要联系客服获取，可同时说明自己使用的系统和客户端。拿到适配链接后，按 [Clash Verge Rev 教程](https://eoht.net/serve/antiwall/clash-verge-rev)或 [Shadowrocket 教程](https://eoht.net/serve/antiwall/shadowrocket)导入并更新节点。订阅链接包含账号访问权限，不要公开分享。
 
 <a id="yinxingren-annual-plan"></a>
 
